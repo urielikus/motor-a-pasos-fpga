@@ -1,0 +1,7 @@
+
+State Machine - |stepper_motor|Q_state
+Name Q_state.S3 Q_state.S2 Q_state.S1 Q_state.S0 
+Q_state.S0 0 0 0 0 
+Q_state.S1 0 0 1 1 
+Q_state.S2 0 1 0 1 
+Q_state.S3 1 0 0 1 
